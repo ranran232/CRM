@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CRM Test",
-  description: "Simple CRM with Next.js, MongoDB, and shadcn/ui",
+  title: "CRM | Made with OpenClaw",
+  description: "A modern CRM built with OpenClaw, Next.js, MongoDB, and shadcn/ui for efficient customer management",
 };
 
 export default function RootLayout({
